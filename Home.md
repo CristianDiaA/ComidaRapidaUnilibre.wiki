@@ -1,4 +1,4 @@
-# Sistema de pedidos para restaurante de comida rápida
+# Comida Rápida Unilibre
 
 Proyecto desarrollado en Java que implementa un sistema de pedidos para un restaurante de comida rápida con atención en mostrador, permitiendo al cajero tomar pedidos con productos en combos, aplicar promociones según el día, y mantener informadas a cocina, caja y entrega sobre el estado de cada pedido. El sistema carga el menú desde archivos de configuración, por lo que se pueden agregar productos, adiciones, combos y promociones sin modificar el código, y al finalizar la jornada genera el cierre de caja diario con su reporte de ventas.
 
