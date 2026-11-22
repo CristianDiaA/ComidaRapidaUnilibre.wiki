@@ -21,6 +21,9 @@ Proyecto desarrollado en Java que implementa un sistema de pedidos para un resta
   * Strategy: promociones por horario o día
 
 **Desarrollado por:** Cristian David Diaz Alarcon, Shara Liney Moreno Moreno, Jefferson Stiven Rios Castillo.
+
 **Asesorado por:** Claudia Marcela Cifuentes Velásquez
+
 **Versión:** 1.0
+
 **Fecha:** Noviembre 2026
